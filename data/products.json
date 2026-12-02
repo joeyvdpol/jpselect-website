@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "source": "JP SELECT Business Center (echte voorraad en verkopen)",
  "products": [
   {
@@ -463,7 +463,7 @@
    "condition": "very-good",
    "price": 140,
    "retail": 385,
-   "status": "available",
+   "status": "sold",
    "images": [
     "img/jp-2610-029-0n.jpg",
     "img/jp-2610-029-1.jpg",
@@ -479,7 +479,8 @@
    },
    "added": "2026-10-27",
    "demo": false,
-   "note": null
+   "note": null,
+   "soldAt": "2026-12-02"
   },
   {
    "id": "jp-2610-028",
